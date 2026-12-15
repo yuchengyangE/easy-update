@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.1",
-  "notes": "在线更新功能上线：以后有新版打开 App 会自动提示更新。",
+  "versionCode": 11,
+  "versionName": "1.8.2",
+  "notes": "启动画面上线，更新改底部提示条后台下载，不打扰使用。",
   "apkUrl": [
     "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6.apk",
     "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6.apk"
+    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6.apk"
   ]
 }
