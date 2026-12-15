@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "2.0.0",
-  "notes": "2.0：底部双标签「测算 / 设置」，按钮全面放大\n设置页显示激活人和到期时间，点头像可自选（自动裁剪）\n检查更新和署名移入设置页，有新版设置标签带红点\n四款产品A4一页通导出（PNG/PDF）",
+  "versionCode": 19,
+  "versionName": "2.0.1",
+  "notes": "手机长图和A4详细版做好了，导出弹窗里可直接选\nA4详细版全部年份自动分页，表头每页重复\n导出不再带署名，名字只出现在App里\n底部标签图标缩小",
   "apkUrl": [
-    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.0.apk",
-    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.0.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.0.apk"
+    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk",
+    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk"
   ]
 }
