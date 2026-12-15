@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "1.9.1",
-  "notes": "四款产品都能导出A4一页通了\n万年青、裕如意、盛世禧重点各讲各的\n修复启动页两行文字重叠打架",
+  "versionCode": 17,
+  "versionName": "1.9.2",
+  "notes": "修复检查更新点不开、不自动检测\n以后每次打开都会查新版，查不到会自动重试\n手动检查会直接弹出更新公告\n含四款产品A4一页通与启动页修复",
   "apkUrl": [
-    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.1.apk",
-    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.1.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.1.apk"
+    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.2.apk",
+    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.2.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.2.apk"
   ]
 }
