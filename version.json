@@ -1,10 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "2.0.1",
-  "notes": "手机长图和A4详细版做好了，导出弹窗里可直接选\nA4详细版全部年份自动分页，表头每页重复\n导出不再带署名，名字只出现在App里\n底部标签图标缩小",
+  "versionCode": 20,
+  "versionName": "2.0.2",
+  "notes": "更新源接入Gitee，国内不用代理也能查更新\n含手机长图、A4详细版、导出无署名",
   "apkUrl": [
-    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk",
-    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.1.apk"
+    "https://gitee.com/ycy_2/easy-update/raw/master/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.2.apk",
+    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.2.apk",
+    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.2.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v2.0.2.apk"
   ]
 }
