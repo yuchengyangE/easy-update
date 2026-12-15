@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8.5",
-  "notes": "底部新增固定栏，激活信息不再挡住测算内容\n修复启动画面标题被顶掉的动效\n点底部栏可手动检查更新",
+  "versionCode": 15,
+  "versionName": "1.9.0",
+  "notes": "盛世福新增A4一页纸导出，打印给客户更清楚\n可选图片PNG或PDF，保存和分享都可以\n出生日期默认隐藏，署名可开关",
   "apkUrl": [
-    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.8.5.apk",
-    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.8.5.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.8.5.apk"
+    "https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.0.apk",
+    "https://cdn.jsdelivr.net/gh/yuchengyangE/easy-update@main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.0.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yuchengyangE/easy-update/main/%E8%BD%BB%E8%BD%BB%E6%9D%BE%E6%9D%BE%E8%AE%A1%E5%88%92%E4%B9%A6-v1.9.0.apk"
   ]
 }
